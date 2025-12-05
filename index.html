@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGD VIRTUAL NET S.R.L.</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #222;
+        }
+        section {
+            padding: 80px 10%;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+            font-weight: 700;
+        }
+        p {
+            line-height: 1.6;
+            font-size: 18px;
+        }
+        /* Hero */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 100px 10%;
+        }
+        .hero img {
+            width: 45%;
+            border-radius: 10px;
+        }
+        .hero-title {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+        .hero-subtitle {
+            font-size: 20px;
+            margin-bottom: 30px;
+            max-width: 500px;
+        }
+        .btn {
+            background: #000;
+            color: #fff;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 18px;
+        }
+        /* Services / Advantages / Process */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+        .item h3 {
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+        /* Contact */
+        .contact-block {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .contact-text {
+            width: 45%;
+        }
+        .contact-form {
+            width: 45%;
+            background: #f5f5f5;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        .footer {
+            text-align: center;
+            padding: 40px 10%;
+            background: #000;
+            color: #fff;
+            font-size: 16px;
+        }
+        @media(max-width: 900px){
+            .hero, .contact-block {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero img, .contact-text, .contact-form {
+                width: 100%;
+            }
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <div>
+        <h1 class="hero-title">RGD VIRTUAL NET S.R.L.</h1>
+        <p class="hero-subtitle">
+            Consultoría técnica, soporte IT y gestión estratégica para empresas que buscan optimizar sus operaciones digitales. 
+            Impulsamos procesos, infraestructuras y soluciones que permiten crecer con seguridad y eficiencia.
+        </p>
+        <a href="#contacto" class="btn">Contactos</a>
+    </div>
+    <img src="https://plus.unsplash.com/premium_photo-1683140896694-9a2d9a59bc27?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTA0fHxjb21wdXRlcnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="Consultoría técnica">
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="nosotros">
+    <h2>Quiénes Somos</h2>
+    <p style="text-align:center; max-width:900px; margin:0 auto;">
+        En RGD VIRTUAL NET S.R.L. nos especializamos en brindar soluciones tecnológicas precisas y orientadas a resultados. 
+        Acompañamos a empresas en la optimización de sus procesos digitales mediante consultoría técnica y soporte IT integral. 
+        Nuestro compromiso es ayudar a las organizaciones a tomar decisiones informadas, mejorar su infraestructura tecnológica 
+        y adaptarse a un entorno empresarial cada vez más dinámico. Con un enfoque minimalista, eficiente y transparente, 
+        trabajamos para ofrecer soluciones que realmente transforman la operación diaria.
+    </p>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="servicios">
+    <h2>Nuestros Servicios Especializados</h2>
+    <div class="grid-3">
+
+        <div class="item">
+            <h3>Consultoría Técnica Integral</h3>
+            <p>
+                Analizamos a fondo la infraestructura tecnológica de tu empresa para detectar oportunidades de mejora. 
+                Diseñamos estrategias personalizadas que permiten optimizar recursos y mejorar el rendimiento operativo. 
+                Nuestro enfoque minimiza riesgos y prepara a tu organización para escalar de manera segura.
+            </p>
+        </div>
+
+        <div class="item">
+            <h3>Soporte IT y Gestión de Sistemas</h3>
+            <p>
+                Brindamos asistencia técnica continua para garantizar el funcionamiento estable de tus sistemas. 
+                Implementamos soluciones rápidas y eficaces ante incidentes, reduciendo tiempos muertos y mejorando la productividad. 
+                Nuestro servicio se adapta a las necesidades reales de tu empresa.
+            </p>
+        </div>
+
+        <div class="item">
+            <h3>Consultoría en Gestión y Procesos</h3>
+            <p>
+                Ayudamos a redefinir procesos internos para mejorar la eficiencia organizacional. 
+                Analizamos flujos de trabajo, estructuras y herramientas para proponer mejoras claras y aplicables. 
+                Nuestro objetivo es impulsar una gestión moderna, ágil y orientada al crecimiento.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= ADVANTAGES ================= -->
+<section id="ventajas">
+    <h2>Por Qué Elegirnos</h2>
+    <div class="grid-3">
+
+        <div class="item">
+            <h3>Soluciones a Medida</h3>
+            <p>
+                No trabajamos con plantillas. Cada proyecto es diseñado según las necesidades reales de nuestros clientes, 
+                garantizando resultados alineados con sus metas estratégicas.
+            </p>
+        </div>
+
+        <div class="item">
+            <h3>Enfoque Minimalista y Eficiente</h3>
+            <p>
+                Implementamos solo lo necesario para lograr el máximo impacto. Eliminamos complejidades y creamos sistemas 
+                claros, funcionales y fáciles de mantener.
+            </p>
+        </div>
+
+        <div class="item">
+            <h3>Acompañamiento Constante</h3>
+            <p>
+                No solo entregamos soluciones: acompañamos a nuestros clientes en su evolución tecnológica, asegurando 
+                mejoras continuas y soporte confiable en cada etapa.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section id="proceso">
+    <h2>Nuestro Proceso de Trabajo</h2>
+    <div class="grid-3">
+
+        <div class="item">
+            <h3>1. Diagnóstico y Análisis</h3>
+            <p>
+                Evaluamos la situación actual de tu empresa, identificamos necesidades y determinamos los puntos 
+                clave de mejora para crear una estrategia sólida.
+            </p>
+        </div>
+
+        <div class="item">
+            <h3>2. Implementación Estratégica</h3>
+            <p>
+                Diseñamos soluciones a medida y las implementamos con precisión, garantizando compatibilidad, 
+                eficiencia y mínima interrupción operativa.
+            </p>
+        </div>
+
+        <div class="item">
+            <h3>3. Seguimiento y Optimización</h3>
+            <p>
+                Monitoreamos el funcionamiento de los sistemas y realizamos ajustes continuos para asegurar que 
+                tu empresa siga avanzando con estabilidad y crecimiento.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contacto" class="contact-block">
+    <div class="contact-text">
+        <h2>Conectemos</h2>
+        <p>
+            Si deseas mejorar tus procesos tecnológicos, optimizar tu infraestructura o recibir asesoramiento 
+            profesional, estamos listos para ayudarte.  
+        </p>
+        <p>
+            Escríbenos y te responderemos con una propuesta clara y adaptada a tus necesidades.
+        </p>
+
+        <p><strong>Email:</strong> inbox@rgdvirtualnet.pro</p>
+        <p><strong>Dirección:</strong> Calle 837 2562 San Francisco Solano, Buenos Aires, 1881</p>
+    </div>
+
+    <div class="contact-form">
+        <h3>Formulario de Contacto</h3>
+        <form>
+            <input type="text" placeholder="Nombre">
+            <input type="email" placeholder="Correo electrónico">
+            <textarea rows="4" placeholder="Mensaje"></textarea>
+            <button class="btn" type="submit" style="width:100%;">Enviar</button>
+        </form>
+    </div>
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    © 2025 RGD VIRTUAL NET S.R.L. — Soluciones Técnicas y Consultoría Profesional.
+</footer>
+
+</body>
+</html>
